@@ -25,7 +25,7 @@ src_unpack() {
 }
 
 src_install() {
-	make_desktop_entry "/opt/pdfsam/bin/pdfsam.sh --enable-native-access=javafx.graphics" -d "pdfsam" -n "PDFsam" -c "Office" -C "Modify pdf" -i "pdfsam.png" -e "Terminal=false"
+	make_desktop_entry "/opt/pdfsam/bin/pdfsam.sh --enable-native-access=javafx.graphics" -d "pdfsam" -n "PDFsam" -c "Office" -C "Modify pdf" -i "pdfsam" -e "Terminal=false"
 
 	curl "https://github.com/torakiki/pdfsam/blob/master/pdfsam-basic/src/main/resources/images/basic/512x512.png" -o pdfsam.png
 
