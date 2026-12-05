@@ -25,7 +25,7 @@ RESTRICT="bindist mirror"
 BDEPEND="app-arch/libarchive"
 RDEPEND="
 	app-emulation/protontricks
-	games-steam/steam
+	games-util/steam-launcher
 	dev-lang/python
 "
 
